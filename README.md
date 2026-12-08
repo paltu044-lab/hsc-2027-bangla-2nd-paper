@@ -1,2 +1,6 @@
-# hsc-2027-bangla-2nd-paper
-HSC 2027 Bangla 2nd Paper MCQ Learning App
+# HSC 2027 বাংলা ২য় পত্র MCQ
+প্রাথমিক PWA কাঠামো; ছয়টি অধ্যায়ের নেভিগেশন ও অফলাইন ক্যাশিং রয়েছে।
+
+**দ্রষ্টব্য:** এই starter-এ ১,৮০০টি MCQ নেই। প্রতি অধ্যায়ের ৩০০টি প্রশ্ন, চারটি বিকল্প, উত্তর ও ব্যাখ্যা যাচাই করে পরবর্তী ধাপে যুক্ত করতে হবে।
+
+Netlify deploy: build command ফাঁকা রাখুন; publish directory `.`।
